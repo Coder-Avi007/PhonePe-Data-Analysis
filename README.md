@@ -76,7 +76,7 @@ The project uses PhonePe transaction datasets containing:
 
 ## 📸 Dashboard Preview
 
-[Download Dashboard PDF](PhonePe_Dashboard.pdf)
+https://github.com/Coder-Avi007/PhonePe-Data-Analysis/blob/main/Dashboard.png
 
 ---
 
