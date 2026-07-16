@@ -77,7 +77,8 @@ The project uses PhonePe transaction datasets containing:
 ## 📸 Dashboard Preview
 
 ```
-file:///A:/PhonePe_Analysis.pdf
+<img width="1235" height="712" alt="image" src="https://github.com/user-attachments/assets/f454e056-f7ba-43c3-b003-6626898602ce" />
+
 ```
 
 ---
